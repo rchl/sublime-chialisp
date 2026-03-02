@@ -28,13 +28,12 @@
               }
             }
           },
-          "type": "object",
           "allOf": [
             {
               "$ref": "sublime://settings/LSP-plugin-base"
             },
             {
-              "$ref": "sublime://settings/Chialisp#/definitions/PluginConfig"
+              "$ref": "#/definitions/PluginConfig"
             }
           ]
         }
